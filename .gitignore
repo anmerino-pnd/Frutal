@@ -1,0 +1,12 @@
+.env
+.venv/
+datos/
+notebooks/
+src/frutal.egg-info/
+
+__pycache__/
+__init__.py
+*.pyc
+*.pyo
+
+logs/*
