@@ -13,10 +13,12 @@ BASE_DIR = find_project_root(Path(__file__))
 
 # Definición de rutas
 DATA_DIR = BASE_DIR / "datos"
+HFSQL_DATA_DIR = DATA_DIR / "FrutalRespaldo"
 
 
 # 🔥 Crear directorios automáticamente
 for path in [
-    DATA_DIR
+    DATA_DIR,
+    HFSQL_DATA_DIR
              ]:
     path.mkdir(parents=True, exist_ok=True)
