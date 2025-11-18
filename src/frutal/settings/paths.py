@@ -22,3 +22,8 @@ for path in [
     HFSQL_DATA_DIR
              ]:
     path.mkdir(parents=True, exist_ok=True)
+
+# Tablas = Todos los de ADM junto con Empleados
+# ADM_INGRESOSEGRESOS
+# Sucursales tabla
+# Empleados tabla 
