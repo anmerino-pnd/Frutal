@@ -23,7 +23,3 @@ for path in [
              ]:
     path.mkdir(parents=True, exist_ok=True)
 
-# Tablas = Todos los de ADM junto con Empleados
-# ADM_INGRESOSEGRESOS
-# Sucursales tabla
-# Empleados tabla 
